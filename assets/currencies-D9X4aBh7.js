@@ -1,1 +1,0 @@
-const l=[{code:"CNY",label:"人民币（CNY）"},{code:"HKD",label:"港币（HKD）"},{code:"JPY",label:"日元（JPY）"},{code:"SGD",label:"新币（SGD）"},{code:"KRW",label:"韩元（KRW）"},{code:"MYR",label:"马币（MYR）"},{code:"EUR",label:"欧元（EUR）"},{code:"GBP",label:"英镑（GBP）"},{code:"USDT",label:"USDT"}],c=l.filter(e=>e.code!=="USDT").map(e=>e.code);export{c as f,l as r};
