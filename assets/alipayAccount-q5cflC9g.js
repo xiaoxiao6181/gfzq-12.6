@@ -1,0 +1,1 @@
+function t(a){return`withdraw_alipay_${a||""}`}function i(a){localStorage.removeItem(t(a))}function o(a,e,r){localStorage.setItem(t(a),JSON.stringify({name:e.trim(),account:r.trim()}))}export{i as c,o as s};
